@@ -1,0 +1,10 @@
+@startuml
+left to right direction
+actor Student
+
+rectangle "Course Registration System" {
+  usecase "Register Course" as RegisterCourse
+}
+
+Student --> RegisterCourse
+@enduml

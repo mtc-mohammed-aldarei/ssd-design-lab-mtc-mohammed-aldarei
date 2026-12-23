@@ -1,0 +1,11 @@
+@startuml
+class Student {
+  +registerCourse(course: Course)
+}
+
+class Course {
+  +checkPrerequisites(student: Student): boolean
+}
+
+Student "1..*" -- "1..*" Course : registers
+@enduml
